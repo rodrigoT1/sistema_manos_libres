@@ -1,0 +1,9 @@
+{
+  "perfil": "SUAVE",
+  "sensibilidad": 1.45,
+  "zona_neutra": 10,
+  "umbral_boca": 0.24,
+  "umbral_cejas": 0.025,
+  "umbral_guino": 0.26,
+  "umbral_sonrisa": 0.38
+}
